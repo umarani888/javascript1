@@ -1,0 +1,42 @@
+let fullname= "uma";
+let age= 19;
+let semester= "6th";
+let haslaptop= false;
+let avgattendence= "85%";
+
+console.log(fullname);
+console.log(age);
+console.log(semester);
+console.log(haslaptop);
+console.log(avgattendence);
+
+let city="Delhi";
+let graduationyear=2070;
+let isHosteller=true;
+let cgpa=8.9;
+let student={course:"Bsc",collegeName:"VCIWU"};
+console.log(city);
+console.log(graduationyear);
+console.log(isHosteller);
+console.log(cgpa);
+console.log(student);
+
+let firstName = "Arjun";
+let lastName = "Reddy";
+console.log(firstName);
+console.log(lastName);
+
+//let 123name = "Ravi";//invalid
+let $amount = 2000;//vaild
+//let var = "keyword";//invalid
+//let is-Eligible = true;//invalid
+let homeTown = "Chennai";//valid
+console.log($amount);
+console.log(homeTown);
+
+//question 5 answer C
+
+//QUESTION 6 ANSWER B
+//CORRECT PROGRAM
+let city2 ="Delhi";
+console.log(city2);

@@ -1,0 +1,18 @@
+console.log("20" + "5" + 3);
+console.log(4 + "6" + 2);
+console.log("8"+2+"2");
+console.log("7"+2+3);
+console.log("hello"+5);
+console.log("20"-5);
+console.log("10"*2);
+let value=Number("25");
+console.log(value);
+let text=String(25);
+console.log(text);
+let result=Boolean(1);
+console.log(result);
+let a="5";
+let b=2;
+let c=true;
+console.log(a+b+c);
+console.log(Number(a)+b+c);
